@@ -15,7 +15,7 @@
 
 | 프로젝트 | 설명 | 기술 | 링크 |
 |---|---|---|---|
-| **🕔&nbsp;오늘도<br>퇴근** | 퇴근 카운트다운, 오늘 번 돈, 연휴 D-day와 연차 추천을 보여 주는 직장인용 바탕화면 위젯. 출시 후 v1.0.7까지 업데이트 | C# · WPF | [Microsoft Store](https://apps.microsoft.com/detail/9P4CV3XZ7SS9) · 코드는 요청 시 공유 |
+| **🕔&nbsp;오늘도<br>퇴근** | 퇴근 카운트다운, 오늘 번 돈, 연휴 D-day와 연차 추천을 보여 주는 직장인용 바탕화면 위젯. 출시 후 v1.0.7까지 업데이트 | C# · WPF | [Microsoft Store](https://apps.microsoft.com/detail/9P4CV3XZ7SS9) · [소개](https://github.com/dang0321/clockout-showcase) |
 | **🧭&nbsp;CodeRoute** | 알고리즘 문제를 풀고 자동 채점을 받는 학습 사이트 (265문제, 4개 언어) | Python · Django · Docker | [실행기 · 릴리스](https://github.com/dang0321/coderoute-launcher) · 코드는 요청 시 공유 |
 | **🔍&nbsp;Stepwise** | Python 코드를 브라우저에서 한 단계씩 실행하며 보여 주는 알고리즘 시각화 도구 | TypeScript | [바로 써 보기](https://dang0321.github.io/stepwise/) · [코드](https://github.com/dang0321/stepwise) |
 | **🏙️&nbsp;DaejeonHub** | 공공데이터 기반 대전 지역정보 커뮤니티. 지도, 경로 안내, AI 챗봇 (팀 프로젝트)<br>🔧 Django 백엔드를 붙여 개인 디벨롭 예정 | Vue 3 · Vite · Kakao Maps · OpenAI API | [배포 사이트](https://teamdaejeonhub.netlify.app/) · [코드](https://github.com/dang0321/vibecoding-teampjt) |
